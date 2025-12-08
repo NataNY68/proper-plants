@@ -1,0 +1,57 @@
+section {
+  display: grid;
+  align-items: start;
+  grid-template-columns: 3fr 1fr;
+  gap: 1em;
+}
+
+.plant-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 0.5em;
+}
+
+span[role="plant-image"] {
+  margin: 0.5rem;
+  font-size: 5em;
+}
+
+.plant-list div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid lightgray;
+}
+
+#add-to-cart {
+  margin: 0 1em;
+  margin-bottom: 1em;
+  width: 12em;
+  height: 2em;
+}
+
+h3 {
+  margin: 0.5em;
+}
+
+span {
+  margin-top: 0.25em;
+}
+
+span[role="plant-icon"] {
+  margin: 0;
+  font-size: 1.1em;
+}
+
+.cart-plant {
+  margin: 0 0.5em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cart-plant button {
+  padding: 0;
+  width: 7em;
+  height: 9vh;
+}
